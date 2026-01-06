@@ -1,11 +1,11 @@
 {
-  "coach_count": 7365,
-  "student_count": 20156,
+  "coach_count": 7775,
+  "student_count": 20528,
   "chapter_count": 32,
-  "workshop_count": 2437,
+  "workshop_count": 2630,
   "monthlies_count": 51,
-  "events_count": 239,
+  "events_count": 265,
   "busiest_month": 11,
   "slowest_month": 12,
-  "average_rating": 4.775713954028326
+  "average_rating": 4.780806487947736
 }
